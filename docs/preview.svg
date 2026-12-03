@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="700" viewBox="0 0 1100 700">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="92%" r="80%">
+      <stop stop-color="#512366"/>
+      <stop offset=".55" stop-color="#21142f"/>
+      <stop offset="1" stop-color="#030307"/>
+    </radialGradient>
+    <linearGradient id="peak" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#ffd1ad"/>
+      <stop offset="1" stop-color="#ae70b6"/>
+    </linearGradient>
+    <pattern id="lights" width="13" height="13" patternUnits="userSpaceOnUse">
+      <circle cx="3.5" cy="3.5" r="2.1" fill="#ffd7be"/>
+    </pattern>
+    <clipPath id="mountains">
+      <path d="M245 418 366 238l88 102 125-206 136 175 71-91 168 200z"/>
+    </clipPath>
+  </defs>
+  <rect width="1100" height="700" fill="url(#bg)"/>
+  <g fill="#fff" opacity=".58">
+    <circle cx="96" cy="109" r="2"/><circle cx="221" cy="187" r="2"/>
+    <circle cx="360" cy="83" r="2"/><circle cx="719" cy="95" r="2"/>
+    <circle cx="958" cy="160" r="2"/><circle cx="1040" cy="72" r="2"/>
+    <circle cx="843" cy="260" r="2"/><circle cx="132" cy="300" r="2"/>
+  </g>
+  <circle cx="735" cy="212" r="67" fill="#ffd2aa" opacity=".92"/>
+  <circle cx="735" cy="212" r="90" fill="none" stroke="#ffd2aa" opacity=".24"/>
+  <circle cx="735" cy="212" r="120" fill="none" stroke="#ffd2aa" opacity=".12"/>
+  <path d="M245 418 366 238l88 102 125-206 136 175 71-91 168 200z" fill="url(#peak)"/>
+  <rect x="230" y="215" width="680" height="225" fill="url(#lights)" clip-path="url(#mountains)" opacity=".96"/>
+  <path d="M0 582h72v-74h46v74h33v-105h55v105h49v-70h62v70h35v-119h55v119h47v-84h44v84h44v-123h58v123h36v-65h60v65h47v-103h48v103h46v-79h62v79h49v-111h45v111h70v118H0z" fill="#06060b"/>
+  <g fill="#f3a965" opacity=".65">
+    <circle cx="94" cy="548" r="2"/><circle cx="177" cy="524" r="2"/>
+    <circle cx="337" cy="551" r="2"/><circle cx="484" cy="496" r="2"/>
+    <circle cx="590" cy="537" r="2"/><circle cx="826" cy="515" r="2"/>
+    <circle cx="994" cy="542" r="2"/>
+  </g>
+  <text x="550" y="625" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="32" font-weight="700" letter-spacing="9">PARTICLE PORTRAIT</text>
+  <text x="550" y="661" text-anchor="middle" fill="#e9cbbd" font-family="Arial,sans-serif" font-size="16">A glowing landscape built from light</text>
+</svg>

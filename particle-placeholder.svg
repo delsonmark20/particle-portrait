@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420">
+  <defs>
+    <radialGradient id="sky">
+      <stop stop-color="#29204b"/>
+      <stop offset="1" stop-color="#05050a"/>
+    </radialGradient>
+    <linearGradient id="mountain" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#ffc49e"/>
+      <stop offset="1" stop-color="#8c5aa8"/>
+    </linearGradient>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="2" fill="#ffe1c9"/>
+    </pattern>
+    <clipPath id="land">
+      <path d="M0 335 112 205l73 74 119-170 119 141 72-77 145 162v85H0z"/>
+    </clipPath>
+  </defs>
+  <rect width="640" height="420" fill="url(#sky)"/>
+  <circle cx="444" cy="116" r="54" fill="#ffcfaa" opacity=".9"/>
+  <circle cx="444" cy="116" r="77" fill="none" stroke="#ffcfaa" opacity=".24"/>
+  <circle cx="444" cy="116" r="101" fill="none" stroke="#ffcfaa" opacity=".12"/>
+  <g fill="#fff" opacity=".72">
+    <circle cx="72" cy="70" r="2"/><circle cx="157" cy="119" r="1.5"/>
+    <circle cx="246" cy="58" r="1.7"/><circle cx="550" cy="54" r="1.5"/>
+    <circle cx="594" cy="177" r="2"/><circle cx="86" cy="196" r="1.5"/>
+    <circle cx="351" cy="92" r="1.5"/><circle cx="520" cy="235" r="1.6"/>
+  </g>
+  <path d="M0 335 112 205l73 74 119-170 119 141 72-77 145 162v85H0z" fill="url(#mountain)"/>
+  <rect y="170" width="640" height="250" fill="url(#dots)" clip-path="url(#land)" opacity=".92"/>
+  <path d="M0 350q90-38 180 0t180 0 180 0 180 0v70H0z" fill="#09080e" opacity=".75"/>
+</svg>
